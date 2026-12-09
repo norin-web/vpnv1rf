@@ -1,0 +1,7 @@
+packages:
+  - .
+onlyBuiltDependencies:
+  - esbuild
+supportedArchitectures:
+  os: [current, linux]
+  cpu: [current, x64, arm64]
