@@ -1,7 +1,7 @@
 export const site = {name:'Thanos VPN',email:'ivan@gem-cad.best',appStore:'https://apps.apple.com/app/id6801128192'};
 export const screens = [
- {name:'VPN connection',file:'main.webp',title:'Your connection, at a glance.',description:'Connect to the VPN and see your connection status. Network traffic routed through the VPN is encrypted to help protect your everyday browsing.',alt:'Thanos VPN main screen showing a connected VPN and selected server'},
- {name:'Server locations',file:'locations.webp',title:'Choose where you connect.',description:'Explore available server locations and choose one for your connection. Server availability and performance can vary with your network and location.',alt:'Thanos VPN server locations screen with search and favorite servers'},
+ {name:'Connection',file:'main.webp',title:'Your connection, at a glance.',description:'Connect to the VPN and see your connection status. Network traffic routed through the VPN is encrypted to help protect your everyday browsing.',alt:'Thanos VPN main screen showing a connected VPN and selected server'},
+ {name:'Locations',file:'locations.webp',title:'Choose where you connect.',description:'Explore available server locations and choose one for your connection. Server availability and performance can vary with your network and location.',alt:'Thanos VPN server locations screen with search and favorite servers'},
  {name:'AdBlocker',file:'adblock.webp',title:'Make room for your browsing.',description:'Reduce certain ads and unwanted content with local ad blocking. Follow the setup guidance in the app to get started.',alt:'Thanos VPN AdBlocker setup guide showing how to enable extensions'}
 ];
 export const faqs = [
